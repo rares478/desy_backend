@@ -1,0 +1,40 @@
+# Maps site expertise pillars to Semantic Scholar fields-of-study labels (case-insensitive token match).
+# Tune these lists without code changes; re-sync publications so rows have fields_of_study_match populated.
+app:
+  publications:
+    expertise:
+      cps:
+        - Robotics
+        - Control systems
+        - Electrical engineering
+        - Computer engineering
+        - Internet of things
+        - Systems engineering
+        - Mechanical engineering
+        - Embedded systems
+        - Environmental science
+        - Engineering
+        - Computer science
+        - Physics
+        - Biology
+      dependability:
+        - Computer security
+        - Cryptography
+        - Software engineering
+        - Reliability
+        - Operating systems
+        - Environmental science
+        - Engineering
+        - Medicine
+        - Biology
+      intelligent:
+        - Machine learning
+        - Artificial intelligence
+        - Computer vision
+        - Natural language processing
+        - Cognitive science
+        - Computation and language
+        - Computer science
+        - Medicine
+        - Biology
+        - Engineering

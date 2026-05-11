@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Cybersecurity Seminars",
+    "funder": "Google.org",
+    "partner": null,
+    "period": "2024-2026",
+    "category": "Intelligent Systems",
+    "description": "Program de seminarizare în domeniul cybersecurity finanțat prin Google.org Cybersecurity Seminars.",
+    "impact": "high",
+    "displayOrder": 0,
+    "featured": true
+  },
+  {
+    "title": "FortifyAI",
+    "funder": null,
+    "partner": "École Centrale de Lyon",
+    "period": "2024-2025",
+    "category": "Intelligent Systems",
+    "description": "HW-SW Co-Design pentru algoritmi AI, axat pe inovație și eficiență.",
+    "impact": "high",
+    "displayOrder": 1,
+    "featured": true
+  },
+  {
+    "title": "Inno-EUt+",
+    "funder": null,
+    "partner": "European University of Technology (EUt+)",
+    "period": "2021-2023",
+    "category": "Multi-domain",
+    "description": "Proiect de dimensiune europeană în cadrul alianței EUt+.",
+    "impact": "medium",
+    "displayOrder": 2,
+    "featured": false
+  },
+  {
+    "title": "Drone Autonome pentru Mentenanță Feroviară",
+    "funder": null,
+    "partner": "Siemens",
+    "period": "2023-2024",
+    "category": "Cyber-Physical Systems",
+    "description": "Colaborare industrială pentru utilizarea dronelor comerciale în servicii de mentenanță feroviară.",
+    "impact": "medium",
+    "displayOrder": 3,
+    "featured": false
+  },
+  {
+    "title": "ProSEco",
+    "funder": "FP7 European Project",
+    "partner": null,
+    "period": "2010-2013",
+    "category": "Cyber-Physical Systems",
+    "description": "Design colaborativ al produselor-servicii integrate.",
+    "impact": "medium",
+    "displayOrder": 4,
+    "featured": false
+  }
+]
